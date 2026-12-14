@@ -1,0 +1,109 @@
+body {
+  background-color: #08111b;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 40px 15px;
+}
+
+.title {
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.app {
+  background-color: white;
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.add-bar {
+  background-color: #009688;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.add-bar input {
+  flex: 1;
+  background-color: #4db6ac;
+  border: none;
+  border-radius: 8px;
+  height: 50px;
+  padding: 0 15px;
+  color: white;
+  font-size: 18px;
+}
+
+.add-bar input:focus {
+  outline: none;
+}
+
+#addBtn {
+  background-color: white;
+  color: #009688;
+  border: none;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.list-area {
+  background-color: #dddddd;
+  padding: 20px;
+}
+
+.list-group-item {
+  border-radius: 0 !important;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.finish-btn {
+  background-color: #03a9f4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 25px;
+  font-weight: bold;
+}
+
+.delete-btn {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 25px;
+  font-weight: bold;
+}
+
+.counters {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.badge.bg-danger {
+  background-color: #e91e63 !important;
+}
+
+.badge.bg-info {
+  background-color: #03a9f4 !important;
+}
+.list-group-item .btn-danger {
+  background-color: #e91e63;
+  border-color: #e91e63;
+}

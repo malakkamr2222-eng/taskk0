@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+<link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body>
+  <h1 class="title">To Do List</h1>
+
+  <div class="app">
+    <div class="add-bar">
+      <input type="text" id="taskInput" placeholder="Add a task...">
+      <button id="addBtn">+</button>
+    </div>
+
+    <div class="list-area">
+      <ul id="taskList" class="list-group">
+        <li id="emptyMsg" class="list-group-item text-center text-muted">No Tasks To Show</li>
+      </ul>
+    </div>
+
+    <div class="actions">
+      <button id="finishAllBtn" class="finish-btn">Finish</button>
+      <button id="deleteAllBtn" class="delete-btn">Delete</button>
+    </div>
+
+    <div class="counters">
+      <span>Tasks <span id="tasksCount" class="badge bg-danger">0</span></span>
+      <span>Completed <span id="completedCount" class="badge bg-info">0</span></span>
+    </div>
+  </div>
+
+  <script src="bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
